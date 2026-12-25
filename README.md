@@ -27,6 +27,23 @@ provide decoration.
 
 Hertha is as much an artistic project as a technical one.
 
+## Hertha in Motion: From Fireflies to Rainbows
+
+### Fireflies
+A gentle, warm display inspired by fireflies on a summer evening.
+
+https://github.com/user-attachments/assets/a9ae803a-6947-4e3f-af15-4d6e0fc3461f
+
+
+### Orla – A Rainbow of Colour
+A playful rainbow display named after my eldest granddaughter.
+
+
+
+https://github.com/user-attachments/assets/6c3e7202-2f49-438b-b2e7-15880939d6aa
+
+
+
 ## Equipment
 
 | Component | Description |
